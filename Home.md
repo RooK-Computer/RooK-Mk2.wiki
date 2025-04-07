@@ -30,7 +30,7 @@ udate_config=1
 
 Don't forget to replace the "de" in the first line with the code of your country.
 
-## The physical buttons
+## Physical buttons
 
 RooK has three physical buttons: Quit game, reset game and shutdown console. Those three Buttons are connected to GPIO Pins of the Compute Module and will drive the GPIO pin LOW upon pressing the button. The mapping is as follows:
 
