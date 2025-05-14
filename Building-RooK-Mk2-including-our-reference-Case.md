@@ -7,11 +7,11 @@ At first, lay the two slot covers flat onto the opening in the cover and push th
 
 Now install the key caps on the switches and screw the board into the cover. Ensure that the keys don't get stuck while pressing.
 Install the cables for the buttons. They are labeled on one end - use the unlabeled end on the Keys' PCB.
-Install cable ties to route the three cables:
+Install cable ties to route the three cables - pay close attention to the location of the cable ties:
 
 ![40A81827-192F-454A-94E7-B97E91AF5DEA_1_105_c](https://github.com/user-attachments/assets/e450a3d7-9a7c-41e4-a815-7ceea3ec3c7a)
 
-Pay attention when installing the cable ties: the lock of the cable ties has to be put to the side to prevent them from interfering with the compute module. See here as an example:
+The first one only ties the cable to each other close to the first connector of the PCB. Don't route it around the mounting point close to the connector. Pay attention when installing the cable ties: the lock of the cable ties has to be put to the side to prevent them from interfering with the compute module. See here as an example:
 
 ![IMG_2342](https://github.com/user-attachments/assets/0e5cba9c-0ddd-48c3-8436-870d18dce062)
 
