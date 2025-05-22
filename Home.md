@@ -23,8 +23,8 @@ dtoverlay=audremap
 If you're using RetroPie and want to use WiFi, you will run into the following problem: RetroPie won't let you configure Wifi using controller input unless the country is set. You can either use raspi-config (using a keyboard) or put a file `wpa_supplicant.conf` onto the boot partition. Put the following contents into the file:
 
 ```
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 country=de
-ctrl_interface=/var/run/wpa_supplicant
 udate_config=1
 ```
 
